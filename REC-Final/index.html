@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Natal - A Cidade do Sol</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Cabeçalho com título e subtítulo -->
+  <header class="topo">
+    <img src="bandeira-rio-grande-do-norte.png" alt="Bandeira, estado do Rio Grande do Norte" class="logo">
+    <div>
+      <h1>Natal</h1>
+      <p class="subtitulo">Conheça a Cidade do Sol, capital do Rio Grande do Norte</p>
+    </div>
+  </header>
+
+  <!-- Menu com links de âncora -->
+  <nav class="menu">
+    <a href="#historia">História</a>
+    <a href="#pontos">Pontos turísticos</a>
+    <a href="#natureza">Natureza</a>
+    <a href="#curiosidade">Curiosidade</a>
+    <a href="#quiz">Quiz</a>
+  </nav>
+
+  <main>
+
+    <section id="historia" class="bloco">
+      <h2 class="titulo">História</h2>
+      <p>Natal foi fundada no dia 25 de dezembro de 1599. Por ter nascido no dia de Natal, a cidade ganhou esse nome.</p>
+      <p>Antes disso, os portugueses começaram a construir o Forte dos Reis Magos, na entrada do rio Potengi, para proteger a região contra invasores.</p>
+    </section>
+
+    <section id="pontos" class="bloco">
+      <h2 class="titulo">Pontos turísticos</h2>
+      <p>A cidade tem muitas praias e lugares famosos. Alguns dos mais visitados são:</p>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Morro do Careca</h3>
+          <p>Uma duna gigante na praia de Ponta Negra. É o cartão-postal da cidade.</p>
+        </div>
+        <div class="card">
+          <h3>Forte dos Reis Magos</h3>
+          <p>Construção histórica em formato de estrela, na foz do rio Potengi.</p>
+        </div>
+        <div class="card">
+          <h3>Ponte Newton Navarro</h3>
+          <p>Ponte estaiada que liga a zona norte ao resto da cidade.</p>
+        </div>
+        <div class="card">
+          <h3>Arena das Dunas</h3>
+          <p>Estádio construído para a Copa do Mundo de 2014, com teto que lembra as dunas.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="natureza" class="bloco">
+      <h2 class="titulo">Natureza</h2>
+      <p>O rio Potengi corta a cidade e encontra o mar perto do Forte dos Reis Magos.</p>
+      <p>Bem pertinho de Natal ficam as Dunas de Genipabu, famosas pelos passeios de buggy, e o Cajueiro de Pirangi, considerado o maior cajueiro do mundo.</p>
+    </section>
+
+    <article id="curiosidade" class="destaque">
+      <h2 class="titulo">Você sabia?</h2>
+      <p>Durante a Segunda Guerra Mundial, os Estados Unidos montaram uma base aérea perto de Natal. Por causa da posição da cidade, ela ficou conhecida como "Trampolim da Vitória".</p>
+    </article>
+
+    <!-- Quiz -->
+    <section id="quiz" class="bloco">
+      <h2 class="titulo">Quiz: quanto você sabe sobre Natal?</h2>
+      <div class="painel">
+        <p class="placar">Acertos: <span id="placar">0</span> de 10</p>
+        <p class="contador">Respondidas: <span id="respondidas">0</span>/10</p>
+      </div>
+
+      <!-- barra de progresso -->
+      <div class="barra">
+        <div id="progresso" class="progresso"></div>
+      </div>
+
+      <!-- as perguntas são criadas pelo JavaScript aqui dentro -->
+      <div id="perguntas"></div>
+
+      <p id="mensagem-final" class="mensagem-final"></p>
+
+      <button id="btn-reiniciar" class="btn">Reiniciar quiz</button>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <p>Matheus Barreto — SENAC Natal — UC15</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
